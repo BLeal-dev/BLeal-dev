@@ -122,7 +122,7 @@ The project aims to explore HTTP communication, API development, database integr
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BLeal-dev&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BLeal-dev&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 
 </div>
 
