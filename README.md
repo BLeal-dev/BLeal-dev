@@ -73,7 +73,7 @@ A collaborative academic project developed at UFRPE, designed to manage library 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-[View Repository](https://github.com/BLeal-dev/Sistema-de-Gerenciamento-de-Biblioteca)
+[View Repository](https://github.com/BLeal-dev/Sistema-de-Gerenciamento-de-Biblioteca) • [Live Demo](https://ruralinda.streamlit.app/)
 
 ---
 
